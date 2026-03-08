@@ -1,0 +1,11 @@
+robot_parameters:
+
+  max_speed: 0.5
+
+  obstacle_distance_threshold: 1.0
+
+  gas_threshold: 70
+
+  temperature_threshold: 50
+
+  sensor_update_rate: 2
